@@ -1,7 +1,7 @@
 # Muhammad Umar
 
 **NOC Operations | Network & FTTH Support | Virtualization & Monitoring**  
-Lahore / Kasur, Pakistan &nbsp;|&nbsp; ADP Computer Science, Virtual University of Pakistan
+Lahore / Kasur, Pakistan &nbsp;|&nbsp; ADP Computer Science, University of Okara Pakistan
 
 I work in live ISP and NOC operations, supporting corporate connectivity, managing FTTH/OLT infrastructure, and maintaining virtualized monitoring environments. This profile serves as a technical archive for sanitized lab topologies, deployment SOPs, and troubleshooting documentation.
 
